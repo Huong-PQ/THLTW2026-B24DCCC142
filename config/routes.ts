@@ -25,6 +25,16 @@
 		icon: 'HomeOutlined',
 	},
 	{
+    path: '/doan-so',
+    name: 'Bài 1 - Trò chơi đoán số',
+    component: '@/pages/DoanSo',
+  },
+  {
+    path: '/theo-doi-hoc-tap',
+    name: 'Bài 2 - Theo dõi tiến độ học tập',
+    component: '@/pages/TheoDoiHocTap',
+  },
+	{
 		path: '/bai2',
 		name: 'product',
 		component: './Products/product',

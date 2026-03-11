@@ -34,6 +34,18 @@
     name: 'Bài 2 - Theo dõi tiến độ học tập',
     component: '@/pages/TheoDoiHocTap',
   },
+
+  	// Bài thực hành 2
+	{
+		path: '/bai1',
+		name: 'Bài 1 - Oẳn Tù Tì',
+		component: './TroChoiOanTuTi',
+	},
+	{
+		path: '/bai2',
+		name: 'Bài 2 - Ngân hàng câu hỏi',
+		component: './NganHangCauHoi',
+	},
 	{
 		path: '/bai2',
 		name: 'product',

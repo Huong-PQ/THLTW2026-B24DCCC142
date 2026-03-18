@@ -46,12 +46,20 @@
 		name: 'Bài 2 - Ngân hàng câu hỏi',
 		component: './NganHangCauHoi',
 	},
+	// Bài th3
 	{
-		path: '/bai2',
-		name: 'product',
-		component: './Products/product',
-		icon: 'HomeOutlined',
-	},
+  path: '/th03',
+  name: 'TH03',
+  routes: [
+    { path: 'nhan-vien', name: 'Nhân viên', component: '@/pages/TH03/NhanVien' },
+    { path: 'dich-vu', name: 'Dịch vụ', component: '@/pages/TH03/DichVu' },
+    { path: 'dat-lich', name: 'Đặt lịch', component: '@/pages/TH03/LichHen/dat_lich' },
+	{ path: 'lich-hen', name: 'Lịch hẹn', component: '@/pages/TH03/LichHen' },
+    { path: 'danh-gia', name: 'Đánh giá', component: '@/pages/TH03/DanhGia' },
+    { path: 'trang-chu', name:'Thống kê báo cáo',component: '@/pages/TH03/TrangChu' },
+  ],
+},
+
 	{
 		path: '/gioi-thieu',
 		name: 'About',

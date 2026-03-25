@@ -1,4 +1,6 @@
-﻿export default [
+﻿import route from "mock/route";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -59,7 +61,41 @@
     { path: 'trang-chu', name:'Thống kê báo cáo',component: '@/pages/TH03/TrangChu' },
   ],
 },
+// Bài thực hành 4
 
+    {
+      path: '/quan-ly-van-bang',
+      name: 'Quản lý Văn bằng',
+      routes: [
+        {
+          path: '/quan-ly-van-bang/so-van-bang',
+          name: 'Quản lý Sổ văn bằng',
+          component: '@/pages/QuanLyVanBang/components/ManageSoVanBang',
+        },
+        {
+          path: '/quan-ly-van-bang/quyet-dinh',
+          name: 'Quyết định tốt nghiệp',
+          component: '@/pages/QuanLyVanBang/components/ManageQuyetDinh',
+        },
+        {
+          path: '/quan-ly-van-bang/cau-hinh',
+          name: 'Cấu hình biểu mẫu',
+          component: '@/pages/QuanLyVanBang/components/ManageCauHinhBieuMau',
+        },
+        {
+          path: '/quan-ly-van-bang/thong-tin',
+          name: 'Thông tin văn bằng',
+          component: '@/pages/QuanLyVanBang/components/ManageThongTinVanBang',
+        },
+        {
+          path: '/quan-ly-van-bang/tra-cuu',
+          name: 'Tra cứu văn bằng',
+          component: '@/pages/QuanLyVanBang/components/SearchSoVanBang',
+        },
+      ],
+    },
+
+//   
 	{
 		path: '/gioi-thieu',
 		name: 'About',

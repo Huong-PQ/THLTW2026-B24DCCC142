@@ -94,7 +94,33 @@ export default [
         },
       ],
     },
-
+// Bài thực hành 5
+{
+    name: 'Bài thực hành số 5',
+    path: '/TH05',
+    routes: [
+        {
+            path: '/TH05/danh-sach-clb',
+            name: 'Danh sách câu lạc bộ',
+            component: './TH05/DsCLB',
+        },
+        {
+            path: '/TH05/quan-ly-don',
+            name: 'Quản lý đơn đăng ký',
+            component: './TH05/QuanLyDonDangKi',
+        },
+        {
+            path: '/TH05/quan-ly-thanh-vien',
+            name: 'Quản lý thành viên',
+            component: './TH05/QuanLyThanhVien',
+        },
+        {
+            path: '/TH05/bao-cao-thong-ke',
+            name: 'Báo cáo và thống kê',
+            component: './TH05/BaoCaoThongKe',
+        }
+    ],
+},
 //   
 	{
 		path: '/gioi-thieu',

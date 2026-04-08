@@ -121,7 +121,40 @@ export default [
         }
     ],
 },
-//   
+// Bài thực hành 6
+{
+    name: 'Bài thực hành số 6',
+    path: '/TH06',
+    routes: [
+        {
+            path: '/TH06/kham-pha',
+            name: 'Khám phá điểm đến',
+            component: './TH06/TrangChu',
+        },
+        {
+            path: '/TH06/tao-lich-trinh',
+            name: 'Tạo lịch trình',
+            component: './TH06/Planner',
+        },
+        {
+            path: '/TH06/quan-ly-ngan-sach',
+            name: 'Quản lý ngân sách',
+            component: './TH06/Budget',
+        },
+        {
+            path: '/TH06/quan-ly-diem-den',
+            name: 'Quản lý điểm đến',
+            component: './TH06/Admin/Destinations',
+        },
+        {
+            path: '/TH06/thong-ke',
+            name: 'Thống kê',
+            component: './TH06/Admin/Dashboard',
+        }
+    ],
+},
+// 
+
 	{
 		path: '/gioi-thieu',
 		name: 'About',

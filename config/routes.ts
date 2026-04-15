@@ -153,8 +153,19 @@ export default [
         }
     ],
 },
+// Bài kiểm tra giữa kỳ
+{
+    name: 'Kiểm tra giữa kỳ',
+    path: '/KTGK',
+    routes: [
+        {
+            path: '/KTGK/quan-ly-phong-hoc',
+            name: 'Quản lý phòng học',
+            component: './KTGK',
+        }
+    ],
+},
 // 
-
 	{
 		path: '/gioi-thieu',
 		name: 'About',

@@ -153,6 +153,44 @@ export default [
         }
     ],
 },
+// Bài thực hành 7
+{
+  path: '/blog',
+  name: 'Bài thực hành số 7 - Blog cá nhân',
+  routes: [
+    {
+      path: '/blog/home',
+      name: 'Trang chủ',
+      component: './TH07/Home',
+    },
+    {
+      path: '/blog/about',
+      name: 'Giới thiệu',
+      component: './TH07/About',
+    },
+    {
+      path: '/blog/post/:slug',
+      component: './TH07/PostDetail',
+      hideInMenu: true, 
+    },
+    {
+      path: '/blog/admin',
+      name: 'Quản lý',
+      routes: [
+        {
+          path: '/blog/admin/posts',
+          name: 'Quản lý bài viết',
+          component: './TH07/Admin/PostManager',
+        },
+        {
+          path: '/blog/admin/tags',
+          name: 'Quản lý thẻ',
+          component: './TH07/Admin/TagManager',
+        },
+      ],
+    },
+  ],
+},
 // Bài kiểm tra giữa kỳ
 {
     name: 'Kiểm tra giữa kỳ',
@@ -184,6 +222,8 @@ export default [
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+
+
 
 	// DANH MUC HE THONG
 	// {

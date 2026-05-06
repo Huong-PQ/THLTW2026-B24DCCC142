@@ -228,6 +228,29 @@ export default [
     ],
   },
 
+// Thực hành 09
+{
+  name: 'Thực hành 09',
+  path: '/th09',
+  routes: [
+    {
+      name: 'Dashboard',
+      path: '/th09/dashboard',
+      component: './TH09/Dashboard',
+    },
+    {
+      name: 'Kanban Board',
+      path: '/th09/kanban',
+      component: './TH09/KanbanBoard',
+    },
+    {
+      name: 'Danh sách Task',
+      path: '/th09/list',
+      component: './TH09/TaskList',
+    },
+  ],
+},
+
 // Bài kiểm tra giữa kỳ
 {
     name: 'Kiểm tra giữa kỳ',

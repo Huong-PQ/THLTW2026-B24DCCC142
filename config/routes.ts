@@ -191,6 +191,43 @@ export default [
     },
   ],
 },
+// Bài thực hành 8
+{
+    path: '/th08',
+    name: 'Thực hành số 8 - Ứng dụng quản lý tập luyện cá nhân',
+    routes: [
+      {
+        path: '/th08/dashboard',
+        name: 'Trang chủ',
+        component: './TH08/Dashboard',
+      },
+      {
+        path: '/th08/nhat-ky-tap-luyen',
+        name: 'Nhật ký tập luyện',
+        component: './TH08/NhatKyTapLuyen',
+      },
+      {
+        path: '/th08/chi-so-suc-khoe',
+        name: 'Chỉ số sức khỏe',
+        component: './TH08/ChiSoSucKhoe',
+      },
+      {
+        path: '/th08/quan-ly-muc-tieu',
+        name: 'Quản lý mục tiêu',
+        component: './TH08/QuanLyMucTieu', 
+      },
+      {
+        path: '/th08/thu-vien-bai-tap',
+        name: 'Thư viện bài tập',
+        component: './TH08/ThuVienBaiTap',
+      },
+      {
+        path: '/th08',
+        redirect: '/th08/dashboard',
+      },
+    ],
+  },
+
 // Bài kiểm tra giữa kỳ
 {
     name: 'Kiểm tra giữa kỳ',
